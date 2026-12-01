@@ -1,0 +1,114 @@
+{
+  "shape": {
+    "rows": 10000,
+    "columns": 23
+  },
+  "date_range": {
+    "min": "2021-01-01",
+    "max": "2026-09-30",
+    "parse_failures": 0
+  },
+  "data_quality": {
+    "missing_counts": {
+      "Patient_ID": 0,
+      "Age": 0,
+      "Gender": 0,
+      "Region": 0,
+      "Diagnosis_Date": 0,
+      "Smoking_Status": 0,
+      "Cigarettes_Per_Day": 0,
+      "Years_Smoking": 0,
+      "Diagnosed_Organ": 0,
+      "Health_Condition": 0,
+      "Total_Cholesterol_mg_dL": 0,
+      "Systolic_BP_mmHg": 0,
+      "Diastolic_BP_mmHg": 0,
+      "BMI": 0,
+      "Resting_Heart_Rate_bpm": 0,
+      "Diagnosis_Year": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_patient_ids": 0,
+    "bp_anomalies_systolic_le_diastolic": 49,
+    "iqr_outliers": {
+      "Age": {
+        "q1": 34.0,
+        "q3": 68.0,
+        "iqr": 34.0,
+        "lower_bound": -17.0,
+        "upper_bound": 119.0,
+        "outlier_count": 0,
+        "outlier_pct": 0.0
+      },
+      "Cigarettes_Per_Day": {
+        "q1": 0.0,
+        "q3": 7.0,
+        "iqr": 7.0,
+        "lower_bound": -10.5,
+        "upper_bound": 17.5,
+        "outlier_count": 1214,
+        "outlier_pct": 12.14
+      },
+      "Years_Smoking": {
+        "q1": 0.0,
+        "q3": 16.0,
+        "iqr": 16.0,
+        "lower_bound": -24.0,
+        "upper_bound": 40.0,
+        "outlier_count": 438,
+        "outlier_pct": 4.38
+      },
+      "Total_Cholesterol_mg_dL": {
+        "q1": 175.0,
+        "q3": 219.0,
+        "iqr": 44.0,
+        "lower_bound": 109.0,
+        "upper_bound": 285.0,
+        "outlier_count": 32,
+        "outlier_pct": 0.32
+      },
+      "Systolic_BP_mmHg": {
+        "q1": 113.0,
+        "q3": 134.0,
+        "iqr": 21.0,
+        "lower_bound": 81.5,
+        "upper_bound": 165.5,
+        "outlier_count": 38,
+        "outlier_pct": 0.38
+      },
+      "Diastolic_BP_mmHg": {
+        "q1": 71.0,
+        "q3": 84.0,
+        "iqr": 13.0,
+        "lower_bound": 51.5,
+        "upper_bound": 103.5,
+        "outlier_count": 97,
+        "outlier_pct": 0.97
+      },
+      "BMI": {
+        "q1": 23.2,
+        "q3": 29.8,
+        "iqr": 6.6,
+        "lower_bound": 13.3,
+        "upper_bound": 39.7,
+        "outlier_count": 35,
+        "outlier_pct": 0.35
+      },
+      "Resting_Heart_Rate_bpm": {
+        "q1": 68.0,
+        "q3": 82.0,
+        "iqr": 14.0,
+        "lower_bound": 47.0,
+        "upper_bound": 103.0,
+        "outlier_count": 108,
+        "outlier_pct": 1.08
+      }
+    }
+  },
+  "kpis": {
+    "total_patients": 10000,
+    "current_smokers": 3015,
+    "recorded_organ_category": 7227,
+    "recorded_health_condition": 5772
+  }
+}
